@@ -18,13 +18,11 @@
 | --- | --- |
 | [AymanDev Preset](AymanDevPreset.ini) | جاهز |
 | [AymanDev Vivid Realism](AymanDevVividRealism.ini) | جاهز |
-| نسخة NVIDIA | قريباً |
-| نسخة AMD | قريباً |
 
 كل التنزيلات في [صفحة الموقع](https://dispatcharabic.com/downloads).
 
 ## English
 
-A sharper picture and stronger colors when you play your PlayStation or Xbox on a PC screen. The two color presets are ready. The NVIDIA and AMD versions: soon.
+A sharper picture and stronger colors when you play your PlayStation or Xbox on a PC screen. The two color presets are ready.
 
 مبني على [Veyra](https://github.com/Likely7/Veyra-NRVideo)، برنامج مجاني مفتوح المصدر من Likely7 برخصة GPL-3.0.
